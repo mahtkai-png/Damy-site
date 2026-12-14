@@ -3,10 +3,16 @@
 
 body{
   font-family: "Noto Sans JP", sans-serif;
+  font-size: 15px;
 }
 
-#title{
+.title{
   text-align: center;
   font-weight: bold;
-  font-size: 50px;
+  font-size: 30px;
+  padding-top: 5px;
+}
+
+.title > .title text big{
+  bat
 }
