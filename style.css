@@ -15,4 +15,6 @@ body{
 .title text big{
   font-size: 30px;
   font-weight: bold;
+  background-color: blue;
 }
+
