@@ -19,4 +19,17 @@ body{
 }
 
 
+body {
+  margin: 0; /* ブラウザ既定の余白を消す */
+}
+
+.title1 {
+  background-color: #f0f4f8; /* 端から端まで広げたい色 */
+}
+
+.title {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
 
