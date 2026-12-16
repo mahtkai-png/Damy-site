@@ -8,28 +8,18 @@ body{
 
 
 
+
 .title-text-big{
   font-size: 30px;
   font-weight: bold;
-  background-color: #d6d6d6;
   text-align: center;
-  padding:0px;
+}
+
+.title{
   margin: 0px;
-  border: 0px;
+  background-color: aliceblue;
 }
 
 
-body {
-  margin: 0; /* ブラウザ既定の余白を消す */
-}
 
-.title1 {
-  background-color: #f0f4f8; /* 端から端まで広げたい色 */
-}
-
-.title {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 24px;
-}
 
